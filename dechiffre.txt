@@ -1,0 +1,2 @@
+test avec deux rotors.
+au bout de 26 lettres, le deuxieme rotor tourne d une position.
