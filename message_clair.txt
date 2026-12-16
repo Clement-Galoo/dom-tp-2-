@@ -1,0 +1,2 @@
+Ceci est un test de enigma.
+chaque lettre fait tourner le premier rotor d une position.

@@ -6,8 +6,8 @@ protected:
     std::string _cipher;
 
 public:
-    Encrypt() = default;
-    virtual ~Encrypt() = default;
+    Encrypt() {}
+    virtual ~Encrypt() {}
 
     std::string plain() const;
     std::string cipher() const;
@@ -15,6 +15,6 @@ public:
     virtual void encode() = 0;
     virtual void decode() = 0;
 
-    void read(const std::string& filename, bool isCipher = false);
-    void write(const std::string& filename, bool isCipher = true) const;
+    void read(std::string filename, bool isCipher = false);
+    void write(std::string filename, bool isCipher = true) const;
 };
